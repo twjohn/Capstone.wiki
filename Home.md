@@ -1,7 +1,5 @@
 Welcome to the Capstone wiki!
 
-capstone project wiki
-
 RF tool
 
 This tool is to be designed to assist sales persons in generating a 
