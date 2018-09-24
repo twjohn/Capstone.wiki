@@ -23,3 +23,6 @@ our first milestone to provide the following functionality:
 As we progress we plan to add more functionality to the like power
 handling, and line size matching. We will also continue to update the
 wiki as the project progresses.
+
+Libraries researched for this project:
+Windows.h
