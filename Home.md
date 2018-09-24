@@ -26,3 +26,5 @@ wiki as the project progresses.
 
 Libraries researched for this project:
 Windows.h
+
+Using the Windows API (application programming interface) allows us to have a GUI of some sort rather than the traditional console. This library will allow us to have checkboxes, drop down boxes, and etc.
