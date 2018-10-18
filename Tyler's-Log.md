@@ -1,4 +1,5 @@
 October 18, 2018
+
 Attempted to work on project to implement a feature that fetches data from a XML file and populate a list-view with the data. IntelliJ kept throwing error saying main was not found no matter what I tried. I was not able to make any progress because of this error. I tried to change SDK and language level to see if that was the issue, but it didn't work either.
 
 October 3, 2018
