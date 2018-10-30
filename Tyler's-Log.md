@@ -1,6 +1,6 @@
 October 29, 2018
 
-The GUI has been created, and we have started to implement the logic needed to make the UI function as needed and display the proper information.
+The GUI has been created, and we have started to implement the logic needed to make the UI function as needed and display the proper information. Inserted all transmitters into the combo box. Was also able to display transmitter data on UI based upon the user selected data for the transmitter combo box.
 
 October 18, 2018
 
