@@ -1,6 +1,8 @@
-October 30, 2018
+October 31, 2018
 
-GUI has been updated more, added some styles. set restrictions on the channel and tpo text-fields to be numbers only. It does not allow letters or symbols to be entered. Also reformated the way transmitter information is displayed based upon user input. Added logic to automatically fill out PA MODULES combobox when a certain transmitter is picked. Created a spot for a RF Diagram to be displayed. added a simple conditional to test if the corrects requirements were met to display a diagram for the user input(more conditions will be added in the future, the ones implemented now are for testing purposes).
+GUI has been updated more, added some styles. set restrictions on the channel and tpo text-fields to be numbers only. It does not allow letters or symbols to be entered. Also reformated the way transmitter information is displayed based upon user input. Added logic to automatically fill out PA MODULES combobox when a certain transmitter is picked. Created a spot for a RF Diagram to be displayed. added a simple conditional to test if the corrects requirements were met to display a diagram for the user input(more conditions will be added in the future, the ones implemented now are for testing purposes). also added a feature that automatically loads transmitters into their combobox upon starting the program.
+
+updated xml file with transmitters to have all transmitters needed.
 
 October 29, 2018
 
